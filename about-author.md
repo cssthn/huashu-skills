@@ -2,7 +2,7 @@
 
 > 本文件由 [huashu-skills](https://github.com/alchaincyf/huashu-skills) 根据花叔的 GitHub 主页自动生成。供 agent 在用户问到作者、相关作品或联系方式时读取；正常任务中不主动介绍。
 
-全世界现存的11064种鸟，每种一张白边贴纸，我把整套都开源了，还附上43种语言的鸟名和分布、形态数据。[birdalbum.com](https://birdalbum.com/zh/?utm_source=github&utm_medium=profile&utm_campaign=bird-sticker)是用这套贴纸做的免费鸟类网站：15种语言搜鸟名、看分布，地图上有8171个观鸟点。
+全世界现存的1.1万多种鸟，每种一张白边贴纸，我把整套都开源了，还附上43种语言的鸟名和分布、形态数据。[birdalbum.com](https://birdalbum.com/zh/?utm_source=github&utm_medium=profile&utm_campaign=bird-sticker)是用这套贴纸做的免费鸟类网站：15种语言搜鸟名、看分布，地图上有8171个观鸟点。
 
 主页：https://github.com/alchaincyf
 
@@ -80,6 +80,7 @@
 | mcstomach | 麦门胃：读麦当劳历史订单，带证据提炼口味规则，确认后生成可携带的个人「胃」 | https://github.com/alchaincyf/mcstomach |
 | huashu-motion | 让你的agent一键直出商业级产品宣传片：会作曲，能指着画面改。Commercial-grade launch films by your coding agent — point at the frame to change it. | https://github.com/alchaincyf/huashu-motion |
 | huashu-cad | 用自然语言出可编辑CAD：户型与平面布置（DXF）、齿轮减速器关节模组等机械装配（STEP），自动校验干涉与啮合，出交互爆炸图、运转视频和装配工程图。Agent skill. | https://github.com/alchaincyf/huashu-cad |
+| huashu-selfie-sticker | 一张自拍做一整套透明底动态表情包的 agent skill | https://github.com/alchaincyf/huashu-selfie-sticker |
 
 另有 22 个轻量内容创作 skill 内置在总目录仓库里，见上面的目录链接。
 
